@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — NeuralNex</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><span class="brand-icon">⬡</span> NeuralNex</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="features.html">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="technology.html">Technology</a></li>
+          <li class="nav-item"><a class="nav-link" href="founders.html">Founders</a></li>
+          <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="hero-bg-grid"></div>
+    <div class="container text-center position-relative">
+      <div class="fade-in">
+        <p class="section-label">Get In Touch</p>
+        <h1 class="section-title">Ready to Go <span class="gradient-text">Intelligent?</span></h1>
+        <p class="hero-sub mt-3 mx-auto">
+          Whether you're exploring AI for the first time or ready to go all in —
+          we'd love to hear from you. Drop us a message and we'll get back within 24 hours.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT FORM ===== -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="row g-5 align-items-start justify-content-center">
+
+        <!-- Form -->
+        <div class="col-lg-7 fade-in">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="name" placeholder="Your full name" required />
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" class="form-control" id="email" placeholder="you@company.com" required />
+              </div>
+              <div class="col-12">
+                <label for="company" class="form-label">Company</label>
+                <input type="text" class="form-control" id="company" placeholder="Your company name" />
+              </div>
+              <div class="col-12">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" rows="6" placeholder="Tell us about your use case..." required></textarea>
+              </div>
+              <div class="col-12 text-center">
+                <button type="submit" class="btn btn-neon btn-lg px-5">
+                  Send Message <i class="bi bi-send ms-2"></i>
+                </button>
+              </div>
+            </div>
+          </form>
+          <div id="formSuccess" class="form-success-msg text-center mt-4 d-none">
+            <i class="bi bi-check-circle-fill"></i> Message sent! We'll be in touch soon.
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-lg-4 fade-in">
+          <div class="contact-info-card">
+            <div class="contact-info-item">
+              <i class="bi bi-envelope-fill"></i>
+              <div>
+                <strong>Email Us</strong>
+                <span>hello@neuralnex.ai</span>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <i class="bi bi-geo-alt-fill"></i>
+              <div>
+                <strong>Headquarters</strong>
+                <span>San Francisco, CA &amp; Mumbai, India</span>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <i class="bi bi-clock-fill"></i>
+              <div>
+                <strong>Response Time</strong>
+                <span>Within 24 hours, always.</span>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <i class="bi bi-people-fill"></i>
+              <div>
+                <strong>Founders</strong>
+                <span>Heer Shah &amp; Jenil Shah</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-4">
+          <a class="footer-brand" href="index.html"><span class="brand-icon">⬡</span> NeuralNex</a>
+          <p class="footer-tagline mt-3">Intelligence that thinks ahead. Built for the future, available today.</p>
+        </div>
+        <div class="col-lg-4 text-lg-center">
+          <h6 class="footer-heading">Quick Links</h6>
+          <ul class="footer-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="technology.html">Technology</a></li>
+            <li><a href="founders.html">Founders</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <h6 class="footer-heading">Follow Us</h6>
+          <div class="social-links">
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="footer-divider" />
+      <p class="footer-copy text-center">© 2026 NeuralNex Inc. All rights reserved. Founded by Heer Shah &amp; Jenil Shah.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
